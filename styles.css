@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+nav{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    width: 100%;
+    align-items: center;
+    padding: 1rem;
+    gap: 2rem;
+}
+
+nav h1 {/* moving left of 50% of elements width*/
+    font-size: 2rem;
+}
+
+.theme-btn {
+}
